@@ -1,12 +1,7 @@
 import React from "react";
-import {
-  ArrowDownIcon,
-  GithubIcon,
-  LinkedinIcon,
-  DownloadIcon,
-  ArrowUpIcon,
-} from "lucide-react";
+import { ArrowDown, Download, ArrowUp } from "lucide-react";
 import NeumorphicBox from "./ui/NeumorphicBox";
+import { GithubIcon, LinkedinIcon } from "./ui/BrandIcons";
 import UsmanBgRemoved from "../asset/images/Usman-bgRemoved.png";
 import Image from "next/image";
 import handleDownloadCV from "../utils/handleDownloadCV";
@@ -43,7 +38,7 @@ const HeroSection = () => {
                   target="_blank"
                   className="px-6 py-3 hover:text-blue-400 transition-colors flex items-center gap-2 cursor-pointer"
                 >
-                  <DownloadIcon size={18} />
+                  <Download size={18} />
                   Download CV
                 </a>
               </NeumorphicBox>
@@ -98,7 +93,7 @@ const HeroSection = () => {
             className="text-gray-400 hover:text-blue-400 transition-colors w-10 h-10 rounded-4xl bg-blue-950 flex items-center justify-center"
             aria-label="Scroll to About Section"
           >
-            <ArrowUpIcon size={24} />
+            <ArrowUp size={24} />
           </button>
         </footer>
       </div>

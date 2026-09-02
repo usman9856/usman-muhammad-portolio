@@ -1,5 +1,6 @@
 import React from "react";
-import { ExternalLinkIcon, GithubIcon } from "lucide-react";
+import { ExternalLink } from "lucide-react";
+import { GithubIcon } from "./BrandIcons";
 import NeumorphicBox from "./NeumorphicBox";
 import Image from "next/image";
 interface ProjectCardProps {
@@ -59,7 +60,7 @@ const ProjectCard = ({
               rel="noopener noreferrer"
               className="text-gray-400 hover:text-blue-400 transition-colors"
             >
-              <ExternalLinkIcon size={20} />
+              <ExternalLink size={20} />
             </a>
           )}
         </div>
