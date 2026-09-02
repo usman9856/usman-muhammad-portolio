@@ -32,9 +32,9 @@ const employmentHistory = [
   },
   {
     id: 3,
-    title: "Backend Developer Intern",
+    title: "MERN Developer Intern",
     company: "Smarnovative Labs",
-    period: "July 2023 - Nov 2023",
+    period: "Sept 2023 - Nov 2023",
     description:
       "Designed and developed efficient backend solutions, including managing APIs and integrating front-end elements. Worked on the Restaurant Store project, focusing on MongoDB queries, API consumption, and deploying applications to Amazon EC2 servers.",
     technologies: ["Node.js", "Express.js", "MongoDB", "REST APIs", "AWS EC2"],
@@ -46,7 +46,7 @@ const employmentHistory = [
     period: "Nov 2023 - July 2024",
     description:
       "Led the development of Harvest Link, a blockchain-based solution for the agricultural supply chain. Designed intuitive front-end layouts, integrated multi-user login systems, and leveraged AI for real-time market and crop condition analysis.",
-    technologies: ["React.js", "Laravel", "Blockchain", "AI", "Tailwind CSS"],
+    technologies: ["React.js", "Node.js", "OpenAI API"],
   },
 ];
 
@@ -62,16 +62,14 @@ const EmploymentSection = () => {
           {employmentHistory.map((job, index) => (
             <div
               key={job.id}
-              className={`mb-12 md:flex ${
-                index % 2 === 0 ? "md:flex-row" : "md:flex-row-reverse"
-              }`}
+              className={`mb-12 md:flex ${index % 2 === 0 ? "md:flex-row" : "md:flex-row-reverse"
+                }`}
             >
               {/* Timeline dot */}
               <div className="hidden md:block absolute left-1/2 transform -translate-x-1/2 w-4 h-4 rounded-full bg-blue-400 border-4 border-[#0a192f]"></div>
               <div
-                className={`md:w-1/2 ${
-                  index % 2 === 0 ? "md:pr-12" : "md:pl-12"
-                }`}
+                className={`md:w-1/2 ${index % 2 === 0 ? "md:pr-12" : "md:pl-12"
+                  }`}
               >
                 <NeumorphicBox className="p-6">
                   <div className="flex items-center mb-2">

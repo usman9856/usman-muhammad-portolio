@@ -56,7 +56,7 @@ const AboutSection = () => {
                   </li>
                   <li className="flex justify-between">
                     <span className="text-gray-400">Experience:</span>
-                    <span>1+ Years</span>
+                    <span>2+ Years</span>
                   </li>
                   <li className="flex justify-between">
                     <span className="text-gray-400">Email:</span>

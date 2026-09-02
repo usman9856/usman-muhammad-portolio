@@ -100,7 +100,7 @@ export const PROJECTS = [
     githubLink: "",
   },
   {
-    id: 4,
+    id: 12,
     title: "Harvest Link",
     description:
       "Blockchain and AI-powered platform tackling agricultural supply chain challenges by enhancing transparency, reducing wastage, and ensuring food security. It fosters trust, enables fair trade, and empowers stakeholders with real-time insights into market trends and operational efficiencies.",

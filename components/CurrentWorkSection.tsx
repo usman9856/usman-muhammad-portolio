@@ -14,13 +14,12 @@ const currentProjects = [
       "Node.js",
       "Redux",
       "CSS",
-      "FastAPI",
       "Google Maps",
     ],
     description: `Top AI-Powered Mapping App for Collaboration, Routing & GPS Tracking.
 Manage projects easily with real-time GPS tracking, smart routing, scheduling, team collaboration, CRM integration, Auto Check In/Out, and detailed reports—all in one app for iPad, iPhone, and Android.`,
     progress: 60,
-    startDate: "2022",
+    startDate: "Jan 2025",
   },
   {
     id: 2,
